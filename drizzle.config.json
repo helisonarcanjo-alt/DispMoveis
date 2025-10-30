@@ -1,0 +1,8 @@
+{
+  "out": "./drizzle",
+  "driver": "better-sqlite",
+  "schema": "./src/database/schemas/*",
+  "dbCredentials": {
+    "url": "./src/db/dev.db"
+  }
+}
